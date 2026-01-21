@@ -1,0 +1,64 @@
+<mxfile host="Electron" modified="2025-11-28T23:38:15.302Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/21.6.1 Chrome/112.0.5615.204 Electron/24.6.1 Safari/537.36" etag="fR18LhlvJNf-ini4JXSV" version="21.6.1" type="device">
+  <diagram name="Page-1" id="EjJplwJ5pdS7uU48v6Pz">
+    <mxGraphModel dx="1098" dy="1180" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n2CfArkmkFXcQ08f87ix-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.657;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=default;strokeColor=default;strokeWidth=5;fontFamily=Helvetica;fontSize=11;fontColor=default;endArrow=none;endFill=0;" edge="1" parent="1" source="n2CfArkmkFXcQ08f87ix-1" target="n2CfArkmkFXcQ08f87ix-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="526" y="450" />
+              <mxPoint x="465" y="450" />
+              <mxPoint x="465" y="546" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-1" value="" style="shape=mxgraph.pid.pumps.centrifugal_pump_2;html=1;pointerEvents=1;align=center;verticalLabelPosition=bottom;verticalAlign=top;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="490" width="88.57" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-2" value="" style="shape=mxgraph.pid.vessels.tank;html=1;pointerEvents=1;align=center;verticalLabelPosition=bottom;verticalAlign=top;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="830" y="350" width="140" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-14" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.029;entryY=0.686;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=default;strokeColor=default;strokeWidth=5;fontFamily=Helvetica;fontSize=11;fontColor=default;endArrow=none;endFill=0;" edge="1" parent="1" source="n2CfArkmkFXcQ08f87ix-3" target="n2CfArkmkFXcQ08f87ix-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-3" value="" style="verticalLabelPosition=bottom;align=center;outlineConnect=0;dashed=0;html=1;verticalAlign=top;shape=mxgraph.pid.flow_sensors.vortex;rotation=-180;" vertex="1" parent="1">
+          <mxGeometry x="270" y="528" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-5" value="" style="verticalLabelPosition=bottom;align=center;html=1;verticalAlign=top;pointerEvents=1;dashed=0;shape=mxgraph.pid2valves.valve;valveType=butterfly;actuator=motor" vertex="1" parent="1">
+          <mxGeometry x="350" y="500" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-6" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;font-size:1em;width:100%;height:100%;&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; height=&quot;25&quot;&gt;PT&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; height=&quot;25&quot;&gt;##&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; valign=&quot;bottom&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="html=1;outlineConnect=0;align=center;dashed=0;shape=mxgraph.pid2inst.indicator;mounting=field;overflow=fill;indType=inst;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="995" y="518" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-12" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.97;entryY=0.52;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=default;strokeColor=default;strokeWidth=5;fontFamily=Helvetica;fontSize=11;fontColor=default;endArrow=none;endFill=0;" edge="1" parent="1" source="n2CfArkmkFXcQ08f87ix-7" target="n2CfArkmkFXcQ08f87ix-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="547" />
+              <mxPoint x="640" y="547" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-7" value="" style="verticalLabelPosition=bottom;align=center;html=1;verticalAlign=top;pointerEvents=1;dashed=0;shape=mxgraph.pid2valves.valve;valveType=butterfly;actuator=man;defState=open;" vertex="1" parent="1">
+          <mxGeometry x="650" y="500" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.014;entryY=0.671;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=5;endArrow=none;endFill=0;" edge="1" parent="1" source="n2CfArkmkFXcQ08f87ix-8" target="n2CfArkmkFXcQ08f87ix-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="545" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="865" y="340" />
+              <mxPoint x="780" y="340" />
+              <mxPoint x="780" y="547" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-8" value="" style="verticalLabelPosition=bottom;align=center;dashed=0;html=1;verticalAlign=top;shape=mxgraph.pid.piping.cone_strainer;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="850" y="540" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n2CfArkmkFXcQ08f87ix-11" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;font-size:1em;width:100%;height:100%;&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; height=&quot;25&quot;&gt;PT&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; height=&quot;25&quot;&gt;##&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; valign=&quot;bottom&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="html=1;outlineConnect=0;align=center;dashed=0;shape=mxgraph.pid2inst.indicator;mounting=field;overflow=fill;indType=inst;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="995" y="325" width="50" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

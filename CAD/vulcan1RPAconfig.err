@@ -1,0 +1,20 @@
+
+Started importing sheet: Layout3
+
+Dimension's value differs from actual measurement:
+Type: Linear , Handle: 12E, Displayed Value: 0.000000, Actual Value: 37.913536
+Dimension's value differs from actual measurement:
+Type: Linear , Handle: 12F, Displayed Value: 0.000000, Actual Value: 227.481217
+Dimension's value differs from actual measurement:
+Type: Linear , Handle: 130, Displayed Value: 0.000000, Actual Value: 405.355196
+Dimension's value differs from actual measurement:
+Type: Angular , Handle: 133, Displayed Value: 0.000000, Actual Value: 30.000000
+Entity not imported, type Dimension, Handle: 133
+Dimension's value differs from actual measurement:
+Type: Angular3Pt , Handle: 137, Displayed Value: 0.000000, Actual Value: 7999.977896
+Entity not imported, type Dimension, Handle: 137
+Dimension's value differs from actual measurement:
+Type: Angular , Handle: 139, Displayed Value: 0.000000, Actual Value: 21.832363
+Entity not imported, type Dimension, Handle: 139
+
+Finished importing sheet: Layout3
